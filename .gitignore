@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv/
+__pycache__/
+.course-index.sqlite*
+*.pdf
+
+.vscode/
+.DS_Store
