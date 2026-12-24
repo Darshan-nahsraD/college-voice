@@ -1,0 +1,3 @@
+pipecat-ai[groq,kokoro,runner,silero,webrtc]==1.19.0
+pypdf==7.4.2
+python-dotenv==1.2.4
